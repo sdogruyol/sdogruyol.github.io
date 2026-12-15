@@ -12,12 +12,19 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+{% assign has_sidebar = false %}
+{% if page.author_profile or layout.author_profile or page.sidebar %}
+  {% assign has_sidebar = true %}
+{% endif %}
+
+<div id="main" role="main" class="{% unless has_sidebar %}main--centered{% endunless %}">
   {% include sidebar.html %}
 
-  <div class="archive">
+  <div class="archive{% unless has_sidebar %} archive--centered{% endunless %}">
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      {% if page.title %}
+        <h1 class="page__title">{{ page.title }}</h1>
+      {% endif %}
     {% endunless %}
     {{ content }}
   </div>
