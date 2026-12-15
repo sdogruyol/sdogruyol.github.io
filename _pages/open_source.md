@@ -4,96 +4,128 @@ layout: single
 excerpt: "Open source by Serdar Doğruyol: creator of Kemal, the iyi programming language, and gcry, plus Crystal core team work, Crystal for Rubyists, cryload, tren, and fast-http-server."
 sitemap: true
 permalink: /open_source
-author_profile: true
+author_profile: false
 ---
 
-I started contributing to Open Source in 2013 and never stopped. Over the years I've authored, contributed to, and helped maintain many libraries and frameworks. Here are my most notable projects.
+I started contributing to open source in 2013 and never stopped. Over the years I've created and maintained programming languages, web frameworks, runtimes, and developer tools downloaded over **5 million times**.
 
----
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://kemalcr.com/">Kemal ⚡</a></h2>
+    <span class="project-card__role">Creator &amp; Maintainer</span>
+  </div>
+  <p class="project-card__tagline">Fast, Effective, Simple Web Framework</p>
+  <p class="project-card__desc">The most popular web framework for Crystal. Built from scratch to combine Ruby's expressiveness with C-like performance. Maintained since 2015.</p>
+  <ul class="project-card__stats">
+    <li>3,900+ GitHub stars</li>
+    <li>5M+ total downloads</li>
+    <li>Powers hundreds of production apps worldwide</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://kemalcr.com/">Website &rarr;</a>
+    <a href="https://github.com/kemalcr/kemal">GitHub &rarr;</a>
+  </div>
+</div>
 
-### Kemal ⚡
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://iyi.dev">iyi 🪶</a></h2>
+    <span class="project-card__role">Creator</span>
+  </div>
+  <p class="project-card__tagline">A friendly, fast programming language for people and their agents</p>
+  <p class="project-card__desc">A compiled programming language that keeps Crystal's expressive syntax while compiling each module against its dependencies' declarations rather than their bodies, enabling parallel separate compilation and fast rebuilds.</p>
+  <ul class="project-card__stats">
+    <li>Module-level separate compilation</li>
+    <li>Crystal-inspired syntax</li>
+    <li>Content-hashed build cache</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://iyi.dev">Website &rarr;</a>
+    <a href="https://github.com/iyilang/iyi">GitHub &rarr;</a>
+    <a href="https://packs.iyi.dev">Package Registry &rarr;</a>
+  </div>
+</div>
 
-**[Kemal](https://kemalcr.com/)** - *Fast, Effective, Simple Web Framework*
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/gcry">gcry ♻️</a></h2>
+    <span class="project-card__role">Creator &amp; Maintainer</span>
+  </div>
+  <p class="project-card__tagline">Crystal's native garbage collector, written in Crystal</p>
+  <p class="project-card__desc">A conservative mark-sweep garbage collector built from scratch in pure Crystal. Designed to eliminate Crystal's dependency on Boehm GC while delivering competitive throughput, low RSS, and built-in runtime diagnostics.</p>
+  <ul class="project-card__stats">
+    <li>Pure Crystal (no C extensions)</li>
+    <li>~89% of Boehm throughput</li>
+    <li>~0.95x RSS on Linux</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/gcry">GitHub &rarr;</a>
+  </div>
+</div>
 
-The most popular web framework for Crystal. Built from scratch to combine Ruby's expressiveness with C-like performance. I'm the author and have been maintaining it since 2015.
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://crystal-lang.org/">Crystal 💎</a></h2>
+    <span class="project-card__role">Core Team Member (since 2018)</span>
+  </div>
+  <p class="project-card__tagline">Ruby-inspired, statically typed, compiled to native code</p>
+  <p class="project-card__desc">One of 14 Core Team members worldwide. Contributing to language design, standard library evolution, and ecosystem growth.</p>
+  <div class="project-card__links">
+    <a href="https://crystal-lang.org/">Website &rarr;</a>
+    <a href="https://github.com/crystal-lang/crystal">GitHub &rarr;</a>
+  </div>
+</div>
 
-- ⭐ **3,800+** stars on GitHub
-- 📥 **5M+** total downloads
-- 🏗️ Powers hunders of production applications worldwide
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/cryload">cryload 🏋️</a></h2>
+    <span class="project-card__role">Creator &amp; Maintainer</span>
+  </div>
+  <p class="project-card__tagline">CI-first HTTP load testing</p>
+  <p class="project-card__desc">An HTTP load tester built in Crystal designed to fail CI builds when latency or error regressions occur — single binary, honest latency histograms, and structured JSON output.</p>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/cryload">GitHub &rarr;</a>
+  </div>
+</div>
 
-[View on GitHub →](https://github.com/sdogruyol/kemal)
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://www.crystalforrubyists.com/">Crystal for Rubyists 📖</a></h2>
+    <span class="project-card__role">Author</span>
+  </div>
+  <p class="project-card__tagline">Free community book for Ruby developers</p>
+  <p class="project-card__desc">A free book helping Ruby developers transition smoothly to Crystal — covering syntax, static typing, concurrency with fibers, macros, and practical patterns.</p>
+  <div class="project-card__links">
+    <a href="https://www.crystalforrubyists.com/">Read Free &rarr;</a>
+  </div>
+</div>
 
----
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/tren">tren 🔗</a></h2>
+    <span class="project-card__role">Creator</span>
+  </div>
+  <p class="project-card__tagline">SQL as first-class methods for Crystal</p>
+  <p class="project-card__desc">Write plain SQL and call it as first-class typed methods in your Crystal application. Zero ORM overhead, no magic — just clean, composable database queries.</p>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/tren">GitHub &rarr;</a>
+  </div>
+</div>
 
-### iyi 🪶
+<div class="project-card">
+  <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/fast-http-server">fast-http-server 🚀</a></h2>
+    <span class="project-card__role">Creator</span>
+  </div>
+  <p class="project-card__tagline">Zero-configuration command line HTTP server</p>
+  <p class="project-card__desc">A super fast, zero-configuration static file and prototype HTTP server written in Crystal.</p>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/fast-http-server">GitHub &rarr;</a>
+  </div>
+</div>
 
-**[iyi](https://iyi.dev)** - *A compiled language with Crystal's syntax*
-
-A programming language I created. It keeps Crystal's syntax and compiles each module against its dependencies' declarations, so an edit rebuilds only what that module needs.
-
-- Site: [iyi.dev](https://iyi.dev)
-- Source: [github.com/iyilang/iyi](https://github.com/iyilang/iyi)
-
----
-
-### gcry ♻️
-
-**[gcry](https://github.com/sdogruyol/gcry)** - *Crystal's native garbage collector*
-
-My current main focus: a conservative mark-sweep garbage collector written entirely in Crystal. gcry aims to eliminate Crystal's dependency on the Boehm GC, giving developers better control over memory management with competitive throughput and RSS.
-
-- 📦 **Pure Crystal** implementation - no C extensions required
-- ⚡ **~89% of Boehm throughput** with ~0.95x RSS on Linux
-- 🔬 Built for **performance debugging** with built-in statistics
-
-[View on GitHub →](https://github.com/sdogruyol/gcry)
-
----
-
-### Crystal 💎
-
-**[Crystal](https://crystal-lang.org/)** - *Ruby-inspired, statically typed, compiled to native code*
-
-I've been a **Core Team** member since 2018, one of only 14 members worldwide. I contribute to the language's design, standard library, and ecosystem growth.
-
----
-
-### Crystal for Rubyists 📖
-
-**[Crystal for Rubyists](https://www.crystalforrubyists.com/)** - *Learn Crystal from a dynamic language perspective*
-
-A free book I wrote to help Ruby developers transition to Crystal. Covers syntax, type system, concurrency, macros, and practical examples.
-
----
-
-### cryload 🏋️
-
-**[cryload](https://github.com/sdogruyol/cryload)** - *CI-first HTTP benchmarking tool*
-
-An HTTP load tester built in Crystal that's designed to fail your builds when performance regressions are detected - not just print pretty charts. Perfect for CI pipelines.
-
-[View on GitHub →](https://github.com/sdogruyol/cryload)
-
----
-
-### tren 🔗
-
-**[tren](https://github.com/sdogruyol/tren)** - *SQL as first-class methods*
-
-Tren lets you use your SQL as a first-class method in your Crystal application. No ORM overhead, no magic - just clean, composable database queries.
-
-[View on GitHub →](https://github.com/sdogruyol/tren)
-
----
-
-### fast-http-server 🚀
-
-**[fast-http-server](https://github.com/sdogruyol/fast-http-server)** - *Zero-config HTTP server*
-
-A super fast, zero configuration command line HTTP server written in Crystal. Great for development, file serving, and quick prototypes.
-
-[View on GitHub →](https://github.com/sdogruyol/fast-http-server)
-
----
-
-You can find all my projects on **[GitHub](https://github.com/sdogruyol)**.
+<div class="callout-card">
+  <h3>Support Open Source Work</h3>
+  <p>All of these projects are built and maintained in the open. You can explore every repository on <a href="https://github.com/sdogruyol">GitHub</a> or support ongoing work via GitHub Sponsors.</p>
+  <a href="https://github.com/sponsors/sdogruyol" class="cta-button">Sponsor on GitHub &rarr;</a>
+</div>
