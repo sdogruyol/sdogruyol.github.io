@@ -69,6 +69,13 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   padding-right: 0 !important;
 }
 
+.page--centered .page__content,
+.page--centered .page__meta,
+.page--centered .page__share {
+  float: none !important;
+  width: 100% !important;
+}
+
 /* ==========================================================================
    MASTHEAD / NAVIGATION
    ========================================================================== */
@@ -219,12 +226,10 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   font-size: 0.975rem;
   color: #2563eb !important;
   text-decoration: none !important;
-  border-bottom: 1.5px solid rgba(37, 99, 235, 0.35);
-  padding-bottom: 1px;
 
   &:hover {
     color: #1d4ed8 !important;
-    border-bottom-color: #1d4ed8;
+    text-decoration: underline !important;
   }
 }
 
@@ -728,7 +733,7 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   background: #f8f9fb;
   border: 1px solid #e5e7eb;
   border-left: 3px solid #2563eb;
-  border-radius: 8px;
+  border-radius: 0 8px 8px 0;
   padding: 1.5rem 1.75rem;
   margin: 1.75rem 0;
 
@@ -888,6 +893,7 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   display: flex;
   align-items: flex-start;
   gap: 1.1rem;
+  clear: both;
   margin-top: 2rem;
   padding: 1.35rem 1.5rem;
   background: #f8f9fb;

@@ -68,7 +68,7 @@ layout: default
 
         <aside class="author-card" aria-label="About the author">
           {% if site.author.avatar %}
-            <img class="author-card__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ site.author.name }}" width="56" height="56" loading="lazy">
+            <img class="author-card__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ site.author.name }}" width="56" height="56">
           {% endif %}
           <div class="author-card__body">
             <div class="author-card__name">{{ site.author.name }}</div>
