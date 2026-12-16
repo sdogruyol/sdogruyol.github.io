@@ -48,6 +48,24 @@ I started contributing to open source in 2013 and never stopped. Over the years 
 
 <div class="project-card">
   <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/iyl">iyl 🎯</a></h2>
+    <span class="project-card__role">Creator &amp; Maintainer</span>
+  </div>
+  <p class="project-card__tagline">HTTP load testing that tells the truth</p>
+  <p class="project-card__desc">A CI-first HTTP load tester written from scratch in pure <code>iyi</code> with zero third-party dependencies. Measures honest user-facing latency (eliminating coordinated omission), bisects service capacity with <code>find-limit</code>, supports traffic stages and post-clock JSON assertions, and ships as a single static binary across Linux, macOS, and Windows.</p>
+  <ul class="project-card__stats">
+    <li>6,000 lines of pure iyi</li>
+    <li>Zero third-party packages</li>
+    <li>2–5 MB static binaries &amp; GitHub Action</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/iyl">GitHub &rarr;</a>
+    <a href="https://github.com/sdogruyol/iyl/releases">Releases &rarr;</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-card__header">
     <h2 class="project-card__title"><a href="https://github.com/sdogruyol/gcry">gcry ♻️</a></h2>
     <span class="project-card__role">Creator &amp; Maintainer</span>
   </div>
