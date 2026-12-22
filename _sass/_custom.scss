@@ -1113,6 +1113,12 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
     font-size: 1.55rem;
   }
 
+  /* A wide table scrolls by itself instead of widening the page. */
+  .page__content table {
+    display: block;
+    overflow-x: auto;
+  }
+
   .featured-post,
   .project-card,
   .callout-card,
