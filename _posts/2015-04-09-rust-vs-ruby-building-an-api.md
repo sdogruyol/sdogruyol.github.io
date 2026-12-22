@@ -9,8 +9,6 @@ tags:
 - api
 - json
 
-custom_js:
-- chartkick
 ---
 
 I've been itching to write this blog post for a while. Now that Rust is 1.0.0-beta
@@ -137,9 +135,6 @@ find the sample application at the links below.
 
 Like the Rust application open your browser and go to [http://localhost:9292](http://localhost:9292) to see it in action.
 
-<script src="//www.google.com/jsapi" type="text/javascript"></script>
-<script src="/js/chartkick.js" type="text/javascript"></script>
-
 ## Benchmarks
 
 I've really wondered how Ruby is gonna perform against Rust and that's why benchmarked the
@@ -149,19 +144,21 @@ apps using ***wrk***.
 
 	wrk -c 100 http://localhost:9292
 
-<div id="chart-100" style="height: 300px;"></div>
-<script>
-  new Chartkick.BarChart("chart-100", [{name: "Request Per Second", data: [["Rust", 69486],["JRuby",27441],["MRI",9483]]}, {name: "Timeout", data: [["MRI", 0],["JRuby", 252],["Rust",271]]}], {max: 100000});
-</script>
+| | Requests per second | Timeouts |
+|---|---|---|
+| Rust | 69,486 | 271 |
+| JRuby | 27,441 | 252 |
+| MRI | 9,483 | 0 |
 
 #### 1000 connections
 
 	wrk -c 1000 http://localhost:9292
 
-<div id="chart-1000" style="height: 300px;"></div>
-<script>
-  new Chartkick.BarChart("chart-1000", [{name: "Request Per Second", data: [["Rust", 63979],["JRuby",26810],["MRI",8913]]}, {name: "Timeout", data: [["MRI", 3314],["JRuby", 2410],["Rust",2982]]}], {max: 100000});
-</script>
+| | Requests per second | Timeouts |
+|---|---|---|
+| Rust | 63,979 | 2,982 |
+| JRuby | 26,810 | 2,410 |
+| MRI | 8,913 | 3,314 |
 
 ## Conclusion
 
