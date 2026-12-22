@@ -1,0 +1,32 @@
+{% comment %}
+  Lists the posts of every tag or category. The ids match the links that
+  tag-list.html and category-list.html make.
+  Usage: {% raw %}{% include taxonomy-index.html groups=site.tags %}{% endraw %}
+{% endcomment %}
+{% capture group_names %}{% for group in include.groups %}{{ group[0] | downcase }}#{{ group[0] }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+{% assign group_names = group_names | split: ',' | sort %}
+
+<p class="taxonomy-index">
+  {% for entry in group_names %}
+    {% assign name = entry | split: '#' | last %}
+    <a href="#{{ name | slugify }}" class="page__taxonomy-item">{{ name }}</a>
+  {% endfor %}
+</p>
+
+{% for entry in group_names %}
+  {% assign name = entry | split: '#' | last %}
+  <section class="posts-section" id="{{ name | slugify }}">
+    <h2 class="posts-section__title">{{ name }}</h2>
+    <ul class="writing-list writing-list--compact">
+      {% for post in include.groups[name] %}
+        {% assign post_year = post.date | date: "%Y" | plus: 0 %}
+        <li class="writing-list__item">
+          {% if post_year >= 2025 %}
+            <span class="writing-list__date">{{ post.date | date: "%b %d, %Y" }}</span>
+          {% endif %}
+          <a href="{{ post.url | relative_url }}" class="writing-list__title">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

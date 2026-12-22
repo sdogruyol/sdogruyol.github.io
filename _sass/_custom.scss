@@ -839,6 +839,13 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   font-size: 0.85rem;
 }
 
+.taxonomy-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 2.5rem;
+}
+
 .page__taxonomy-item {
   border-color: #e5e7eb;
   color: #4b5563;
