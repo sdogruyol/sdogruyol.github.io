@@ -59,6 +59,7 @@ I started contributing to open source in 2013. Today I actively maintain 10+ pro
 | **[Kemal](https://kemalcr.com/)** | Creator &amp; Maintainer | Crystal's leading web framework — 5M+ downloads |
 | **[iyi](https://iyi.dev)** | Creator | Compiled language with Crystal's syntax and fast separate compilation |
 | **[iyl](https://github.com/sdogruyol/iyl)** | Creator &amp; Maintainer | Honest-latency HTTP load tester written in pure iyi |
+| **[wtop](https://github.com/sdogruyol/wtop)** | Creator &amp; Maintainer | Windows terminal resource monitor that can go back in time, written in iyi |
 | **[gcry](https://github.com/sdogruyol/gcry)** | Creator &amp; Maintainer | Native conservative mark-sweep GC for Crystal |
 | **[Crystal](https://crystal-lang.org/)** | Core Team Member (since 2018) | Language-level contributions |
 | **[Crystal for Rubyists](https://www.crystalforrubyists.com/)** | Author | Free book teaching Crystal to Ruby developers |

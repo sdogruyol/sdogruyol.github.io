@@ -66,6 +66,25 @@ I started contributing to open source in 2013 and never stopped. Over the years 
 
 <div class="project-card">
   <div class="project-card__header">
+    <h2 class="project-card__title"><a href="https://github.com/sdogruyol/wtop">wtop ⏪</a></h2>
+    <span class="project-card__role">Creator &amp; Maintainer</span>
+  </div>
+  <p class="project-card__tagline">A Windows resource monitor that can go back in time</p>
+  <p class="project-card__desc">A resource monitor for the Windows terminal, written in <code>iyi</code> in the spirit of btop. It keeps the last hour with its processes, so you can jump back to a spike and see what caused it, and it finds who holds a port or has a file open.</p>
+  <ul class="project-card__stats">
+    <li>An hour of process history</li>
+    <li>Single 870 KB exe</li>
+    <li>No admin rights or driver</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://github.com/sdogruyol/wtop">GitHub &rarr;</a>
+    <a href="https://github.com/sdogruyol/wtop/releases">Releases &rarr;</a>
+    <a href="/what-was-that-spike-building-wtop">Read the post &rarr;</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-card__header">
     <h2 class="project-card__title"><a href="https://github.com/sdogruyol/gcry">gcry ♻️</a></h2>
     <span class="project-card__role">Creator &amp; Maintainer</span>
   </div>
