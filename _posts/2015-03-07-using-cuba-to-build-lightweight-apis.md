@@ -14,7 +14,7 @@ Nowadays building an API is a really common task. If you're a Ruby developer cha
 
 Well using Rails is OK but it's not your only choice. Also as you may already know Rails is not a perfect solution for a lightweight API. It has lots of dependencies, requires lots of resources e.g.
 
-Luckily there are great alternatives for building lightweight and scalable APIs with Ruby. I'm pretty sure that you've already heard about [Sinatra](http://http://www.sinatrarb.com) but today i'm gonna be talking about [Cuba](http://cuba.is).
+Luckily there are great alternatives for building lightweight and scalable APIs with Ruby. I'm pretty sure that you've already heard about [Sinatra](https://sinatrarb.com) but today i'm gonna be talking about [Cuba](http://cuba.is).
 
 ## What is Cuba?
 

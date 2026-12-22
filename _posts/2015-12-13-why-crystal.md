@@ -156,4 +156,4 @@ questions and reach me at [@sdogruyol](http://twitter.com/sdogruyol)
 
 Happy Crystaling <3
 
-**P.S:** You can support **Crystal** development with this [fundraiser](https://www.bountysource.com/teams/crystal-lang/fundraiser).
+**P.S:** You can support **Crystal** development by [sponsoring it](https://crystal-lang.org/sponsors/).

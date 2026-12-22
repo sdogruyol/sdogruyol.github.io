@@ -10,7 +10,7 @@ tags:
 
 ---
 
-As you may already know my previous [Stop using Digital Ocean Now! For the greater good !](2013-09-24-stop-using-digital-ocean-now-for-the-greater-good) blog post which is about DO shutting down the account caused tremendous reaction.
+As you may already know my previous [Stop using Digital Ocean Now! For the greater good !](/stop-using-digital-ocean-now-for-the-greater-good) blog post which is about DO shutting down the account caused tremendous reaction.
 
 First of all I'd like to thank to everyone who made comments, read the post or shared it. All that response is pretty important to me and i know that a lot of people are still waiting answers.
 Well the current situation is

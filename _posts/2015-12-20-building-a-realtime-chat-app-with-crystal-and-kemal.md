@@ -10,7 +10,7 @@ tags:
 
 As we all know that the web is getting bigger and the information is being consumed really fast. Most of the web applications are in need of realtime updates to supply this demand. To achieve this ***WebSocket*** technology is a great fit.
 
-In this blog post we are going to build a realtime chat application with ***[Crystal](http://crystal-lang.org/)*** programming language and ***[Kemal](https://github.com/sdogruyol/kemal)***. You'll see that ***how powerful yet easy*** it is. To learn more about ***Crystal*** you can read my [previous post](http://serdardogruyol.com/why-crystal/).
+In this blog post we are going to build a realtime chat application with ***[Crystal](http://crystal-lang.org/)*** programming language and ***[Kemal](https://github.com/sdogruyol/kemal)***. You'll see that ***how powerful yet easy*** it is. To learn more about ***Crystal*** you can read my [previous post](/why-crystal).
 
 # The application
 
@@ -186,7 +186,5 @@ That was easy! In 5 minutes we did build a realtime chat application using WebSo
 To see what i mean you can check [Crystal vs Node.js WebSocket benchmark](https://gist.github.com/sdogruyol/bdd400a6eac13e26228e).
 
 P.S: You can check the source code of this post at [Github](https://github.com/sdogruyol/kemal-chat).
-
-Update: You can check out this [realtime chat demo](http://kemal-react-chat.herokuapp.com/) built with Kemal + React.
 
 Happy Crystaling <3
