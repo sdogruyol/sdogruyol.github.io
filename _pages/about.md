@@ -103,7 +103,7 @@ Originally from Mersin, Turkey. Beyond programming languages, I'm passionate abo
 |----------|-------|
 | Turkish | Native |
 | English | Advanced |
-| Japanese | Upper-Intermediate (JLPT N4 — 125 pts) |
+| Japanese | Elementary (JLPT N4 — 125 pts) |
 
 When I'm not coding, I'm reading about macroeconomics or practicing Japanese.
 
