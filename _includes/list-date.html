@@ -1,0 +1,1 @@
+{% include archived.html date=include.date %}<span class="writing-list__date">{% if archived %}{{ include.date | date: "%Y" }}{% else %}{{ include.date | date: "%b %d, %Y" }}{% endif %}</span>

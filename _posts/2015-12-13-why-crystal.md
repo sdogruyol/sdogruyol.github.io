@@ -1,6 +1,7 @@
 ---
 title: Why Crystal?
 date: '2015-12-13 13:42'
+followup: /why-crystal-10-years-later-performance-and-joy
 tags:
   - crystal
   - ruby

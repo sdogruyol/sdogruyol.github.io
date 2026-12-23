@@ -38,11 +38,8 @@ seo_title: "Serdar Doğruyol - Creator of Kemal, iyi, and gcry"
   </div>
   <ul class="writing-list">
     {% for post in site.posts offset:1 limit:5 %}
-    {% assign post_year = post.date | date: "%Y" | plus: 0 %}
     <li class="writing-list__item">
-      {% if post_year >= 2025 %}
-        <span class="writing-list__date">{{ post.date | date: "%b %d, %Y" }}</span>
-      {% endif %}
+      {% include list-date.html date=post.date %}
       <a href="{{ post.url | relative_url }}" class="writing-list__title">{{ post.title }}</a>
     </li>
     {% endfor %}

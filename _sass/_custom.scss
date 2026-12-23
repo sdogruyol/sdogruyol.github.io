@@ -413,6 +413,17 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   font-weight: 400;
 }
 
+.archive-note {
+  margin: 0 0 2rem;
+  padding: 0.85rem 1.1rem;
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
 .page__content {
   font-size: 1.03125rem;
   line-height: 1.75;

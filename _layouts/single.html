@@ -33,15 +33,10 @@ layout: default
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header class="page__header-block">
           {% if page.id and page.date %}
-            {% assign page_year = page.date | date: "%Y" | plus: 0 %}
             <div class="page__kicker">
-              {% if page_year >= 2025 %}
-                <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
-                {% if page.read_time %}
-                  <span class="page__kicker-sep">&middot;</span>
-                  <span>{% include read-time.html %}</span>
-                {% endif %}
-              {% elsif page.read_time %}
+              <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
+              {% if page.read_time %}
+                <span class="page__kicker-sep">&middot;</span>
                 <span>{% include read-time.html %}</span>
               {% endif %}
             </div>
@@ -50,6 +45,13 @@ layout: default
           {% if page.subtitle %}<p class="page__lead">{{ page.subtitle }}</p>{% endif %}
         </header>
       {% endunless %}
+
+      {% if page.id %}
+        {% include archived.html date=page.date %}
+        {% if archived %}
+          <p class="archive-note" role="note">This post is from {{ page.date | date: "%Y" }} and is kept as an archive. Some of it may be out of date.{% if page.followup %}{% assign followup = site.posts | where: "url", page.followup | first %}{% if followup %} There is a newer one: <a href="{{ followup.url | relative_url }}">{{ followup.title }}</a>.{% endif %}{% endif %}</p>
+        {% endif %}
+      {% endif %}
 
       <section class="page__content" itemprop="text">
         {{ content }}
@@ -97,11 +99,8 @@ layout: default
       <h2 class="page__related-title">More Writing</h2>
       <ul class="writing-list">
         {% for post in site.related_posts limit:4 %}
-          {% assign rel_year = post.date | date: "%Y" | plus: 0 %}
           <li class="writing-list__item">
-            {% if rel_year >= 2025 %}
-              <span class="writing-list__date">{{ post.date | date: "%b %d, %Y" }}</span>
-            {% endif %}
+            {% include list-date.html date=post.date %}
             <a href="{{ post.url | relative_url }}" class="writing-list__title">{{ post.title }}</a>
           </li>
         {% endfor %}

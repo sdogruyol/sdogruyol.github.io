@@ -1,0 +1,4 @@
+{% comment %}
+  Sets `archived` to whether include.date is more than five years ago, counted
+  from when the site is built. 157788000 is five years in seconds.
+{% endcomment %}{% assign archive_before = site.time | date: "%s" | minus: 157788000 %}{% assign post_seconds = include.date | date: "%s" | plus: 0 %}{% if post_seconds < archive_before %}{% assign archived = true %}{% else %}{% assign archived = false %}{% endif %}
