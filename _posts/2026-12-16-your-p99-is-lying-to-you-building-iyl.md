@@ -31,7 +31,7 @@ A client that times each request from when it was *sent* sees the 16 in-flight r
 | p99.9 | 1.49 s | 1.49 s |
 | `--max-p99 100ms` | **PASS (exit 0)** | **FAIL (exit 1)** |
 
-Both numbers are describing the exact same run against the exact same server. The `44.43 ms` service p99 is mathematically true for the requests that entered the server. The `1.43 s` corrected p99 is what users actually experienced, because the 200 requests scheduled during the freeze did not vanish — they waited in line (worst send delay: `1.42 s`).
+Both numbers are describing the exact same run against the exact same server. The `44.43 ms` service p99 is mathematically true for the requests that entered the server. The `1.43 s` corrected p99 is what users actually experienced, because the 300 requests scheduled during the freeze did not vanish — they waited in line (worst send delay: `1.42 s`).
 
 Under saturation, the lie gets worse. Ask a target that takes 200 ms per request for 50 requests a second on a single connection. The server happily answers 5 requests a second with a service p99 of `203.6 ms`. Meanwhile, users waited `3.46 s` at p99, and 130 out of 150 scheduled requests were skipped because the client fell behind its own clock.
 
