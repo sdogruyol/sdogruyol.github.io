@@ -1,6 +1,6 @@
 ---
 title: 'The Zero-Cost Trap: Why AI Code is a Liability'
-date: '2025-02-03 12:00'
+date: '2026-02-03 12:00'
 tags:
   - ai
   - software-engineering
