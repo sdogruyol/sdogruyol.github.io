@@ -29,7 +29,7 @@ The first thing I measured was an incremental build, one comment changed, every 
 | Object code (parallel, cached) | 1.27 | 4% |
 | Linking | 0.80 | 3% |
 
-Twenty-seven seconds of wall time, and 93% of it in semantic analysis and IR generation, all of it on one core. On a machine with 32 cores. That asymmetry alone tells you that the work is not parallelizable, and work that is not parallelizable is usually work that depends on everything else.
+Twenty-nine seconds of wall time, and 93% of it in semantic analysis and IR generation, all of it on one core. On a machine with 32 cores. That asymmetry alone tells you that the work is not parallelizable, and work that is not parallelizable is usually work that depends on everything else.
 
 So I measured the dependency directly. I added 200 typed functions to a program, then 1000. Here is what happened:
 
